@@ -1,0 +1,4 @@
+interface:
+  display_name: "Java Code Review"
+  short_description: "Clean Code-guided Java reviews"
+  default_prompt: "Use $java-code-review to review this Java change for maintainability, correctness, and style."
